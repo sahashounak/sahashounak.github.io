@@ -1,0 +1,27 @@
+/* ===== Shared styles for both pages ===== */
+
+/* Web fonts from Google Fonts (this line must stay above all other rules) */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600&family=Noto+Sans+Bengali:wght@300;600&display=swap");
+
+/* Change the site's colours and font here */
+:root { color-scheme:light; --text:#000000; --bg:#fff9c4a2; --link:#0a589c; --line:#d9dee5; --font:"Nunito Sans", "Noto Sans Bengali", sans-serif; }
+
+/* Page layout: one centred column */
+body { max-width:42rem; margin:0 auto; padding:1.5rem; font-family:var(--font); font-size:1.1rem; font-weight:300; line-height:1.85; letter-spacing:.01em; color:var(--text); background:var(--bg); overflow-wrap:anywhere; }
+a { color:var(--link); }
+
+/* Tabs at the top; aria-current marks the open page */
+nav { display:flex; gap:1.5rem; border-bottom:1px solid var(--line); padding-bottom:.5rem; }
+nav a[aria-current="page"] { font-weight:bold; text-decoration:none; }
+
+/* Profile photo: change width to resize */
+.photo { display:block; width:180px; max-width:100%; border-radius:8px; }
+
+/* Contact links at the bottom of the home page */
+footer { border-top:1px solid var(--line); margin-top:2rem; padding-top:1rem; display:flex; flex-wrap:wrap; gap:1rem; }
+
+/* Reading comfort: font-size above sets text size; these set headings and spacing */
+h1, h2 { font-weight:600; line-height:1.35; }
+h1 { font-size:1.8rem; }
+h2 { font-size:1.35rem; margin-top:2.2rem; }
+li { margin-bottom:.5rem; }
